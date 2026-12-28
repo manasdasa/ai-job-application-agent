@@ -1,0 +1,35 @@
+{
+  "note": "FAKE data for --fake. These jobs and companies are made up. fake_score is not a real Adzuna field.",
+  "count": 3,
+  "results": [
+    {
+      "id": "fake-1",
+      "title": "Junior Data Analyst",
+      "company": { "display_name": "Example Freight Co" },
+      "location": { "display_name": "Dallas, Dallas County", "area": ["US", "Texas", "Dallas County", "Dallas"] },
+      "description": "Example Freight Co is looking for a junior data analyst in Dallas. You will write SQL queries to answer questions from the operations team, use Python to clean and combine data, and keep your work in Git. You will work in a small team and explain your findings in plain language. Coursework or personal projects are welcome in place of work experience. You will also help with...",
+      "redirect_url": "https://example.com/fake-job-1",
+      "created": "2026-12-01T09:00:00Z",
+      "fake_score": 0.82
+    },
+    {
+      "id": "fake-2",
+      "title": "Reporting Analyst",
+      "location": { "display_name": "Plano, Collin County", "area": ["US", "Texas", "Collin County", "Plano"] },
+      "description": "Our client needs a reporting analyst to build weekly Tableau dashboards and Excel reports for the finance team. Some SQL is helpful. You should be comfortable presenting to managers and...",
+      "redirect_url": "https://example.com/fake-job-2",
+      "created": "2026-12-02T09:00:00Z",
+      "fake_score": 0.55
+    },
+    {
+      "id": "fake-3",
+      "title": "Senior Analytics Manager",
+      "company": { "display_name": "Example Retail Group" },
+      "location": { "display_name": "Dallas, Dallas County", "area": ["US", "Texas", "Dallas County", "Dallas"] },
+      "description": "Example Retail Group is hiring a senior analytics manager with 10 or more years of experience to lead a team of eight analysts, own the yearly budget, and set the analytics plan for...",
+      "redirect_url": "https://example.com/fake-job-3",
+      "created": "2026-12-03T09:00:00Z",
+      "fake_score": 0.2
+    }
+  ]
+}

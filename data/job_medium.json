@@ -1,0 +1,6 @@
+{
+  "title": "Entry-Level Data Analyst",
+  "company": "Northwind Labs",
+  "fake_score": 0.60,
+  "description": "Northwind Labs is hiring an entry-level data analyst to help the operations team understand weekly reports. You will write SQL queries to pull records, use Python for simple data cleaning, and share analysis files with Git. The role also asks for Excel dashboards, Tableau charts, and basic statistics such as averages, variance, and simple hypothesis tests. This is a junior role for someone early in their career. It does not require machine learning research or training large models."
+}
